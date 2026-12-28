@@ -17,15 +17,15 @@ A simple, menu-driven Python application for writing, viewing, searching, and de
 
 ## Getting started
 
-1. Save the Python code as `journal_manager.py`.
+1. Save the Python code as `main.py`.
 2. Open a terminal in the project directory.
 3. Run:
 
    ```bash
-   python3 journal_manager.py
+   python3 main.py
    ```
 
-   On Windows, you can also use `python journal_manager.py`.
+   On Windows, you can also use `python main.py`.
 
 ## Menu options
 
